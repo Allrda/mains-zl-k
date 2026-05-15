@@ -38,7 +38,7 @@ return (
       <div className="address-text">
         <p style={{ fontWeight: '600', margin: '0 0 2px 0' }}>Ordu/Altınordu Atatürk Mesleki ve Teknik Anadolu Lisesi</p>
         <p style={{ fontSize: '12px', color: '#888', margin: '0 0 4px 0', fontStyle: 'italic' }}>
-          © {new Date().getFullYear()} devpact. Tüm Hakları Saklıdır.
+          © {new Date().getFullYear()} Tüm Hakları Saklıdır.
         </p>
         <p style={{ fontSize: '13px', color: '#666', margin: 0 }}>
           İletişim: <a href="mailto:miracardabayr@gmail.com" style={{ color: '#0284c7', textDecoration: 'none' }}>miracardabayr@gmail.com</a>
