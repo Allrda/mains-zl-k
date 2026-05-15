@@ -32,19 +32,26 @@ export default function Footer() {
     }
   };
 
-  return (
-    <footer className="site-footer">
-      <div className="footer-content">
-        <div className="address-text">
-          <p style={{ fontWeight: '600', margin: '0 0 4px 0' }}>Ordu/Altınordu Atatürk Mesleki ve Teknik Anadolu Lisesi</p>
-          <p style={{ fontSize: '13px', color: '#666', margin: 0 }}>İletişim: <a href="mailto:miracardabayr@gmail.com" style={{ color: '#0284c7', textDecoration: 'none' }}>miracardabayr@gmail.com</a></p>
-        </div>
-        <div className="action-buttons">
-          <button onClick={() => handleAction('add')} className="action-btn add-btn">+ Yeni Ekle</button>
-          <button onClick={() => handleAction('edit')} className="action-btn add-btn">✎ Düzenle</button>
-          <button onClick={() => handleAction('delete')} className="action-btn delete-btn">× Terim Sil</button>
-        </div>
+return (
+  <footer className="site-footer">
+    <div className="footer-content">
+      <div className="address-text">
+        <p style={{ fontWeight: '600', margin: '0 0 2px 0' }}>Ordu/Altınordu Atatürk Mesleki ve Teknik Anadolu Lisesi</p>
+        <p style={{ fontSize: '12px', color: '#888', margin: '0 0 4px 0', fontStyle: 'italic' }}>
+          © {new Date().getFullYear()} devpact. Tüm Hakları Saklıdır.
+        </p>
+        <p style={{ fontSize: '13px', color: '#666', margin: 0 }}>
+          İletişim: <a href="mailto:miracardabayr@gmail.com" style={{ color: '#0284c7', textDecoration: 'none' }}>miracardabayr@gmail.com</a>
+          <span style={{ margin: '0 8px', color: '#ccc' }}>|</span>
+          Tel: <a href="tel:+905317855229" style={{ color: '#0284c7', textDecoration: 'none' }}>+90 531 785 5229</a>
+        </p>
       </div>
-    </footer>
-  );
+      <div className="action-buttons">
+        <button onClick={() => handleAction('add')} className="action-btn add-btn">+ Yeni Ekle</button>
+        <button onClick={() => handleAction('edit')} className="action-btn add-btn">✎ Düzenle</button>
+        <button onClick={() => handleAction('delete')} className="action-btn delete-btn">× Terim Sil</button>
+      </div>
+    </div>
+  </footer>
+);
 }
